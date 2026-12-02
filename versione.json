@@ -1,7 +1,7 @@
 {
-  "version": "0.2.3",
+  "version": "0.2.4",
   "url": "https://amotken.github.io/",
-  "notes": "Novità: tasto Recupera per le mail nel Cestino (tornano nella cartella di prima, con Annulla).",
-  "installerUrl": "https://github.com/Amotken/amotken.github.io/releases/download/v0.2.3/EZMail-Setup-0.2.3.exe",
-  "sha256": "322012ad7ffef7f2f83aa6b3fd3ad5c11903da7e147afd31833d4c185a4a9e9d"
+  "notes": "Novità: tasto Recupera per le mail nel Cestino e Controlla aggiornamenti nelle Impostazioni.",
+  "installerUrl": "https://github.com/Amotken/amotken.github.io/releases/download/v0.2.4/EZMail-Setup-0.2.4.exe",
+  "sha256": "891f208837f53e7f2c5cda4092afb714e4bb3a3c74149fb9fdd95ef045a131f4"
 }
