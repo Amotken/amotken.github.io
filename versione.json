@@ -1,7 +1,7 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "url": "https://amotken.github.io/",
-  "notes": "Corretto: dopo la sospensione del PC la finestra non resta più nera e la posta si riconnette da sola.",
-  "installerUrl": "https://github.com/Amotken/amotken.github.io/releases/download/v0.2.2/EZMail-Setup-0.2.2.exe",
-  "sha256": "99e4e78c3e14da6f63cf20a1ca780a09101f13761bdc025e5b35641ccad666c9"
+  "notes": "Novità: tasto Recupera per le mail nel Cestino (tornano nella cartella di prima, con Annulla).",
+  "installerUrl": "https://github.com/Amotken/amotken.github.io/releases/download/v0.2.3/EZMail-Setup-0.2.3.exe",
+  "sha256": "322012ad7ffef7f2f83aa6b3fd3ad5c11903da7e147afd31833d4c185a4a9e9d"
 }
